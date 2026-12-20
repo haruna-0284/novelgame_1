@@ -1,13 +1,14 @@
 [_tb_system_call storage=system/_scene1.ks]
 
 [bg  storage="駅_電車無し.jpg"  time="1000"  ]
-[tb_image_show  time="1000"  storage="default/タイトル.png"  width="634"  height="634"  x="10"  y="136"  _clickable_img=""  name="img_1"  ]
+[tb_image_show  time="0"  storage="default/タイトル.png"  width="634"  height="634"  x="10"  y="136"  _clickable_img=""  name="img_1"  ]
 [tb_ptext_show  x="10.975006103515625"  y="0"  size="20"  color="0x000000"  time="1000"  text="使用している画像はGeminiで生成しています。"  face="sans-serif,'メイリオ'"  anim="false"  edge="undefined"  shadow="undefined"  ]
 [glink  color="black"  storage="scene1.ks"  size="30"  text="スタート"  target="*common"  x="197"  y="642"  width=""  height=""  _clickable_img=""  ]
 [s  ]
 *common
 
 [tb_image_hide  time="1000"  ]
+[tb_ptext_hide  time="1000"  ]
 [tb_show_message_window  ]
 [tb_start_text mode=2 ]
 電車が去ったばかりの駅のホームで僕はベンチに座り込んでいた。[l][r]
